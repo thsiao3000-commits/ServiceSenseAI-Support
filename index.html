@@ -109,14 +109,14 @@
         <div class="step">
             <div class="n">2</div>
             <div class="text">
-                <strong>取得 LLM 服務商的 API Key</strong>
-                <div class="sub">OpenAI：<a href="https://platform.openai.com/api-keys" class="inline" target="_blank" rel="noopener">platform.openai.com/api-keys</a><br>Groq：<a href="https://console.groq.com/keys" class="inline" target="_blank" rel="noopener">console.groq.com/keys</a></div>
+                <strong>選擇 AI 服務商</strong>
+                <div class="sub">Apple PCC（1.2.0 起）：不需 API Key，支援 Apple Intelligence 的裝置（iOS 27 以上）可直接使用，請跳到步驟 4。<br>其他服務商需要你自己的 API Key：<br>OpenAI：<a href="https://platform.openai.com/api-keys" class="inline" target="_blank" rel="noopener">platform.openai.com/api-keys</a><br>Groq：<a href="https://console.groq.com/keys" class="inline" target="_blank" rel="noopener">console.groq.com/keys</a><br>Claude（Anthropic，需比 1.2.0 新的版本）：<a href="https://platform.claude.com/settings/keys" class="inline" target="_blank" rel="noopener">platform.claude.com/settings/keys</a></div>
             </div>
         </div>
         <div class="step">
             <div class="n">3</div>
             <div class="text">
-                <strong>在「設定」頁填入 API Key</strong>
+                <strong>在「設定」頁填入 API Key（使用 Apple PCC 可略過）</strong>
                 <div class="sub">選擇服務商 → 貼上 Key → 點「測試金鑰」驗證可用性（免費、不消耗 token）</div>
             </div>
         </div>
@@ -149,14 +149,14 @@
             <div class="step">
                 <div class="n">2</div>
                 <div class="text">
-                    <strong>Get an API key from an LLM provider</strong>
-                    <div class="sub">OpenAI: <a href="https://platform.openai.com/api-keys" class="inline" target="_blank" rel="noopener">platform.openai.com/api-keys</a><br>Groq: <a href="https://console.groq.com/keys" class="inline" target="_blank" rel="noopener">console.groq.com/keys</a></div>
+                    <strong>Choose an AI provider</strong>
+                    <div class="sub">Apple PCC (from version 1.2.0): no API key needed. It works right away on devices that support Apple Intelligence (iOS 27 or later); skip to step 4.<br>The other providers need your own API key:<br>OpenAI: <a href="https://platform.openai.com/api-keys" class="inline" target="_blank" rel="noopener">platform.openai.com/api-keys</a><br>Groq: <a href="https://console.groq.com/keys" class="inline" target="_blank" rel="noopener">console.groq.com/keys</a><br>Claude (Anthropic, needs a version newer than 1.2.0): <a href="https://platform.claude.com/settings/keys" class="inline" target="_blank" rel="noopener">platform.claude.com/settings/keys</a></div>
                 </div>
             </div>
             <div class="step">
                 <div class="n">3</div>
                 <div class="text">
-                    <strong>Paste your API key into Settings</strong>
+                    <strong>Paste your API key into Settings (skip this with Apple PCC)</strong>
                     <div class="sub">Pick a provider, paste the key, then tap "Test Key" to verify (free, no tokens consumed).</div>
                 </div>
             </div>
@@ -183,8 +183,8 @@
 
         <details>
             <summary>這個 app 要付費嗎？<span class="en-q">Does the app cost anything?</span></summary>
-            <p>養車管家AI 本身免費。但你需要 OpenAI 或 Groq 的 API Key，使用費會由 LLM 服務商直接向你收取（按照他們各自的定價）。一次帳單掃描通常花費不到 US$0.01（Groq 免費額度內）至 US$0.05（OpenAI GPT-5.4 視覺辨識模式）。</p>
-            <p class="en">The app itself is free. However, you need an API key from OpenAI or Groq and pay usage fees directly to them at their published rates. A single receipt scan typically costs less than US$0.01 (within Groq's free tier) up to about US$0.05 (OpenAI GPT-5.4 in AI Vision mode).</p>
+            <p>養車管家AI 本身免費。支援 Apple Intelligence 的裝置可使用 Apple PCC（1.2.0 起），不需 API Key，每日有 Apple 設定的用量上限。若改用 OpenAI、Groq 或 Claude（Anthropic），需要你自己的 API Key，使用費由該服務商直接向你收取（按照他們各自的定價）。一次帳單掃描通常花費不到 US$0.01（Groq 免費額度內）至約 US$0.05（OpenAI 視覺辨識模式）；Claude 的費用請參考 Anthropic 的定價。</p>
+            <p class="en">The app itself is free. On devices that support Apple Intelligence you can use Apple PCC (from version 1.2.0) with no API key; Apple applies a daily usage limit. If you use OpenAI, Groq or Claude (Anthropic) instead, you need your own API key and pay usage fees directly to that provider at its published rates. A single receipt scan typically costs less than US$0.01 (within Groq's free tier) up to about US$0.05 (OpenAI in AI Vision mode); for Claude, see Anthropic's pricing.</p>
         </details>
 
         <details>
@@ -258,7 +258,7 @@
 </div>
 
 <footer>
-    © 2026 養車管家AI. Not affiliated with OpenAI, Groq, or any vehicle manufacturer.
+    © 2026 養車管家AI. Not affiliated with Apple, OpenAI, Groq, Anthropic, or any vehicle manufacturer.
 </footer>
 
 </body>
