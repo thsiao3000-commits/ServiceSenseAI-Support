@@ -64,8 +64,8 @@
     <!-- About -->
     <div class="card">
         <h2>關於 養車管家AI / About</h2>
-        <p>養車管家AI 是一款 iOS app，透過 AI 自動辨識你的汽車維修與保養帳單，並依車輛歷史紀錄提供費用合理性與保養週期建議。支援台灣與美國兩地的帳單格式，介面可切換繁體中文與 English。</p>
-        <p class="en">養車管家AI is an iOS app that uses AI to automatically scan car service receipts and track maintenance history. It supports both Taiwan and US receipt formats and the interface switches between Traditional Chinese and English.</p>
+        <p>養車管家AI 是一款 iOS app，用來記錄一輛車的所有開銷：加油／充電、保養維修，以及保險、稅金、規費等其它費用。拍下單據，AI 會自動辨識日期、金額、里程與項目；保養紀錄還會依車輛歷史提供費用合理性與保養週期建議。支援台灣與美國兩地的單據格式，介面可切換繁體中文與 English，並有淺色與深色主題。</p>
+        <p class="en">養車管家AI is an iOS app for keeping track of everything a car costs: fuel and charging, service and repairs, and other expenses such as insurance, taxes and fees. Take a photo of a receipt and the AI reads the date, amount, mileage and line items; for service records it also compares against the vehicle's history to comment on cost and service intervals. It supports Taiwan and US receipt formats, Traditional Chinese and English, and light and dark themes.</p>
     </div>
 
     <!-- Key Features -->
@@ -98,40 +98,42 @@
     <!-- Getting Started -->
     <div class="card">
         <h2>快速開始 / Getting Started</h2>
+        <p>以下說明以最新版本為準，舊版的畫面可能略有不同。</p>
+        <p class="en">These steps describe the latest version; older versions may look a little different.</p>
         <p class="section-label">繁體中文</p>
         <div class="step">
             <div class="n">1</div>
             <div class="text">
                 <strong>新增你的第一輛車</strong>
-                <div class="sub">總覽頁 → 新增車輛 → 填入暱稱、品牌、年份、目前里程</div>
+                <div class="sub">第一次開啟時，在「總覽」點「新增車輛」→ 填入暱稱、品牌、車型、年份、目前里程。之後要再加車：「設定」→「我的車輛」→「新增」</div>
             </div>
         </div>
         <div class="step">
             <div class="n">2</div>
             <div class="text">
                 <strong>選擇 AI 服務商</strong>
-                <div class="sub">Apple PCC（1.2.0 起）：不需 API Key，支援 Apple Intelligence 的裝置（iOS 27 以上）可直接使用，請跳到步驟 4。<br>其他服務商需要你自己的 API Key：<br>OpenAI：<a href="https://platform.openai.com/api-keys" class="inline" target="_blank" rel="noopener">platform.openai.com/api-keys</a><br>Groq：<a href="https://console.groq.com/keys" class="inline" target="_blank" rel="noopener">console.groq.com/keys</a><br>Claude（Anthropic，需比 1.2.0 新的版本）：<a href="https://platform.claude.com/settings/keys" class="inline" target="_blank" rel="noopener">platform.claude.com/settings/keys</a></div>
+                <div class="sub">到「設定」→「AI 服務商」選擇（「設定」在 iPhone 是「總覽」右上角的齒輪，在 iPad 是側邊欄）。<br>Apple PCC（1.2.0 起）：不需 API Key，支援 Apple Intelligence 的裝置（iOS 27 以上）可直接使用，請跳到步驟 4。<br>其他服務商需要你自己的 API Key：<br>OpenAI：<a href="https://platform.openai.com/api-keys" class="inline" target="_blank" rel="noopener">platform.openai.com/api-keys</a><br>Groq：<a href="https://console.groq.com/keys" class="inline" target="_blank" rel="noopener">console.groq.com/keys</a><br>Claude（Anthropic，需比 1.2.0 新的版本）：<a href="https://platform.claude.com/settings/keys" class="inline" target="_blank" rel="noopener">platform.claude.com/settings/keys</a></div>
             </div>
         </div>
         <div class="step">
             <div class="n">3</div>
             <div class="text">
                 <strong>在「設定」頁填入 API Key（使用 Apple PCC 可略過）</strong>
-                <div class="sub">選擇服務商 → 貼上 Key → 點「測試金鑰」驗證可用性（免費、不消耗 token）</div>
+                <div class="sub">「設定」→「AI 服務商」選擇服務商 → 貼上 Key → 點「測試金鑰」驗證可用性（免費、不消耗 token）</div>
             </div>
         </div>
         <div class="step">
             <div class="n">4</div>
             <div class="text">
-                <strong>開始掃描保養帳單</strong>
-                <div class="sub">記錄頁 → 拍照掃描 或 從相簿選擇 → AI 會自動填入欄位供你核對</div>
+                <strong>記下第一筆</strong>
+                <div class="sub">點「＋」（記一筆）→ 選「加油」「充電」「保養」或「其它」→「拍單據」或「從相簿」→ AI 會自動填入欄位供你核對。不想用 AI 也可以選「手動輸入」</div>
             </div>
         </div>
         <div class="step">
             <div class="n">5</div>
             <div class="text">
                 <strong>確認並儲存</strong>
-                <div class="sub">核對 AI 抽出的項目與金額 → 確認儲存 → AI 會產生這次保養的智慧摘要</div>
+                <div class="sub">在「確認內容」核對金額、日期、里程與項目明細 →「儲存」。存錯了可以馬上點提示上的「復原」。由 AI 辨識的保養單據，儲存後幾秒會在該筆紀錄裡出現「AI 分析建議」</div>
             </div>
         </div>
 
@@ -143,35 +145,35 @@
                 <div class="n">1</div>
                 <div class="text">
                     <strong>Add your first vehicle</strong>
-                    <div class="sub">Overview tab → Add Vehicle → enter a nickname, make, year, and current mileage.</div>
+                    <div class="sub">On first launch, tap "Add Vehicle" on Overview and enter a nickname, make, model, year and current mileage. To add another one later: Settings → My Vehicles → Add.</div>
                 </div>
             </div>
             <div class="step">
                 <div class="n">2</div>
                 <div class="text">
                     <strong>Choose an AI provider</strong>
-                    <div class="sub">Apple PCC (from version 1.2.0): no API key needed. It works right away on devices that support Apple Intelligence (iOS 27 or later); skip to step 4.<br>The other providers need your own API key:<br>OpenAI: <a href="https://platform.openai.com/api-keys" class="inline" target="_blank" rel="noopener">platform.openai.com/api-keys</a><br>Groq: <a href="https://console.groq.com/keys" class="inline" target="_blank" rel="noopener">console.groq.com/keys</a><br>Claude (Anthropic, needs a version newer than 1.2.0): <a href="https://platform.claude.com/settings/keys" class="inline" target="_blank" rel="noopener">platform.claude.com/settings/keys</a></div>
+                    <div class="sub">Choose it in Settings → AI Provider (Settings is the gear at the top right of Overview on iPhone, and in the sidebar on iPad).<br>Apple PCC (from version 1.2.0): no API key needed. It works right away on devices that support Apple Intelligence (iOS 27 or later); skip to step 4.<br>The other providers need your own API key:<br>OpenAI: <a href="https://platform.openai.com/api-keys" class="inline" target="_blank" rel="noopener">platform.openai.com/api-keys</a><br>Groq: <a href="https://console.groq.com/keys" class="inline" target="_blank" rel="noopener">console.groq.com/keys</a><br>Claude (Anthropic, needs a version newer than 1.2.0): <a href="https://platform.claude.com/settings/keys" class="inline" target="_blank" rel="noopener">platform.claude.com/settings/keys</a></div>
                 </div>
             </div>
             <div class="step">
                 <div class="n">3</div>
                 <div class="text">
                     <strong>Paste your API key into Settings (skip this with Apple PCC)</strong>
-                    <div class="sub">Pick a provider, paste the key, then tap "Test Key" to verify (free, no tokens consumed).</div>
+                    <div class="sub">Settings → AI Provider → pick a provider, paste the key, then tap "Test Key" to verify (free, no tokens consumed).</div>
                 </div>
             </div>
             <div class="step">
                 <div class="n">4</div>
                 <div class="text">
-                    <strong>Scan a receipt</strong>
-                    <div class="sub">Scan tab → take a photo or choose from library → the AI extracts line items for you to review.</div>
+                    <strong>Add your first entry</strong>
+                    <div class="sub">Tap + (Add Entry) → choose Fuel, Charging, Maintenance or Other → "Scan Receipt" or "From Photos" → the AI fills in the fields for you to review. Prefer not to use AI? Choose "Enter Manually".</div>
                 </div>
             </div>
             <div class="step">
                 <div class="n">5</div>
                 <div class="text">
                     <strong>Review and save</strong>
-                    <div class="sub">Verify the items and amounts, tap Save, and the AI will generate a maintenance insight for this record.</div>
+                    <div class="sub">On "Confirm Details", check the amount, date, mileage and items, then tap Save. Saved the wrong thing? Tap "Undo" on the message that appears. For a service receipt read by the AI, an "AI Recommendation" shows up in that record a few seconds after saving.</div>
                 </div>
             </div>
         </div>
@@ -189,14 +191,14 @@
 
         <details>
             <summary>掃描失敗怎麼辦？<span class="en-q">What should I do if my scan fails?</span></summary>
-            <p>最常見原因是：光線不足、角度太歪、API Key 無效、或達到用量限制。建議：重新拍一張更清楚的照片、或切換到「AI 視覺辨識」模式（對手寫與模糊帳單更穩）、或到設定頁確認 API Key 仍然有效。</p>
-            <p class="en">The most common causes are: bad lighting, skewed angle, invalid API key, or rate limits. Try retaking a clearer photo, switching to "AI Vision" mode (more reliable on handwritten or blurry receipts), or verifying your API key in Settings.</p>
+            <p>最常見原因是：光線不足、角度太歪、API Key 無效、或達到用量限制。建議：重新拍一張更清楚的照片、或到「設定」→「辨識模式」改選「AI 視覺」（對手寫與模糊帳單更穩）、或到設定頁確認 API Key 仍然有效（使用 Apple PCC 時，設定頁會顯示它目前的狀態）。也可以先用「手動輸入」把這筆記下來。</p>
+            <p class="en">The most common causes are: bad lighting, skewed angle, invalid API key, or rate limits. Try retaking a clearer photo, switching Settings → Scan Mode to "AI Vision" (more reliable on handwritten or blurry receipts), or verifying your API key in Settings (with Apple PCC, Settings shows its current status). You can also record the entry with "Enter Manually" in the meantime.</p>
         </details>
 
         <details>
             <summary>辨識出來的金額或項目不對？<span class="en-q">Why is the recognized amount or item wrong?</span></summary>
-            <p>AI 辨識不是 100% 完美。你可以在確認頁或紀錄詳情頁直接點擊任何欄位（類別、日期、店家、里程、項目）進行編輯，總金額會自動重新計算。</p>
-            <p class="en">AI recognition isn't perfect. You can tap any field (category, date, shop, mileage, line items) directly in either the confirm screen or the saved record's detail view to edit it. The total cost recalculates automatically.</p>
+            <p>AI 辨識不是 100% 完美。儲存前，在「確認內容」可以直接修改任何欄位（金額、日期、里程、店家、項目明細）；有項目明細時，金額會自動加總。儲存後，開啟該筆紀錄 → 點「編輯」就能再修改。</p>
+            <p class="en">AI recognition isn't perfect. Before saving, you can change any field on "Confirm Details" (amount, date, mileage, shop, items); when there are items, the amount is their sum. After saving, open the record and tap "Edit" to change it again.</p>
         </details>
 
         <details>
@@ -207,8 +209,14 @@
 
         <details>
             <summary>如何切換中英文介面？<span class="en-q">How do I switch between Chinese and English?</span></summary>
-            <p>設定頁 → 顯示語言 → 選擇「自動 / Auto」（跟隨系統）、「繁體中文」或「English」。切換後立即生效，不用重開 app。</p>
-            <p class="en">Settings → Display Language → pick "Auto" (follows system), "Traditional Chinese", or "English". The change applies immediately without needing to relaunch the app.</p>
+            <p>設定頁 → 顯示語言 → 選擇「自動」（跟隨系統）、「繁體中文」或「English」。切換後立即生效，不用重開 app。</p>
+            <p class="en">Settings → Display Language → pick "Auto" (follows system), "繁體中文" (Traditional Chinese), or "English". The change applies immediately without needing to relaunch the app.</p>
+        </details>
+
+        <details>
+            <summary>如何切換淺色與深色主題？<span class="en-q">How do I switch between light and dark themes?</span></summary>
+            <p>設定頁 → 主題 → 選擇「系統」（跟隨裝置的外觀設定）、「淺色」或「深色」。預設是「系統」。（需比 1.2.0 新的版本）</p>
+            <p class="en">Settings → Theme → pick "System" (follows the device's appearance), "Light", or "Dark". The default is "System". (Needs a version newer than 1.2.0.)</p>
         </details>
 
         <details>
@@ -219,20 +227,20 @@
 
         <details>
             <summary>如何切換公里 (km) 和英里 (mi) 顯示？<span class="en-q">How do I switch between kilometers (km) and miles (mi)?</span></summary>
-            <p>設定頁 → 距離單位 → 選 KM 或 MI。預設會依你的裝置地區自動判斷（美國→英里、其他→公里）。app 內部一律以公里儲存里程資料，切換單位只影響顯示與輸入，既有紀錄不會被重新寫入。因此，一位台灣使用者如果切換到英里模式瀏覽舊紀錄，看到的是精確的 km → mi 換算值；使用者重新切回公里模式時，紀錄值完全不變。掃描美式帳單時，LLM 會在辨識階段把「Odometer: 45,230 mi」乘以 1.609 換成公里後回傳，所以儲存層永遠保持一致。</p>
-            <p class="en">Settings → Distance Unit → pick KM or MI. Defaults to your device region (US → miles, elsewhere → kilometers). The app always stores mileage in kilometers internally; switching units only affects display and input, and existing records are never rewritten. So a Taiwan user switching to miles to view old records sees an accurate km → mi conversion, and switching back to km leaves the stored values unchanged. When scanning US receipts, the LLM multiplies an "Odometer: 45,230 mi" reading by 1.609 to return kilometers, so the storage layer stays consistent.</p>
+            <p>設定頁 → 距離單位 → 選「公里」或「英里」。預設會依你的裝置地區自動判斷（美國→英里、其他→公里）。app 內部一律以公里儲存里程資料，切換單位只影響顯示與輸入，既有紀錄不會被重新寫入。因此，一位台灣使用者如果切換到英里模式瀏覽舊紀錄，看到的是精確的 km → mi 換算值；使用者重新切回公里模式時，紀錄值完全不變。掃描美式帳單時，LLM 會在辨識階段把「Odometer: 45,230 mi」乘以 1.609 換成公里後回傳，所以儲存層永遠保持一致。</p>
+            <p class="en">Settings → Distance Unit → pick Kilometers or Miles. Defaults to your device region (US → miles, elsewhere → kilometers). The app always stores mileage in kilometers internally; switching units only affects display and input, and existing records are never rewritten. So a Taiwan user switching to miles to view old records sees an accurate km → mi conversion, and switching back to km leaves the stored values unchanged. When scanning US receipts, the LLM multiplies an "Odometer: 45,230 mi" reading by 1.609 to return kilometers, so the storage layer stays consistent.</p>
         </details>
 
         <details>
             <summary>如何刪除所有資料？<span class="en-q">How do I delete all my data?</span></summary>
-            <p>在設定頁點擊任何車輛右側的垃圾桶按鈕即可刪除該車輛以及底下的所有保養紀錄（級聯刪除）。若要完全移除所有資料，最徹底的方法是從 iOS 的 app 列表中刪除本 app —— SwiftData 資料庫與 Keychain 條目都會一併被 iOS 清掉。</p>
-            <p class="en">In Settings, tap the trash icon next to any vehicle to delete that vehicle and all its records (cascaded). For a full wipe, uninstall the app from iOS — the SwiftData database and Keychain entries are removed automatically by iOS.</p>
+            <p>到「設定」→「我的車輛」，點車輛右側的「…」→「刪除車輛」，即可刪除該車輛以及底下的所有紀錄（加油／充電、保養、其它）。若要完全移除所有資料，最徹底的方法是從 iOS 的 app 列表中刪除本 app —— SwiftData 資料庫與 Keychain 條目都會一併被 iOS 清掉。</p>
+            <p class="en">In Settings → My Vehicles, tap "…" next to a vehicle and choose "Delete Vehicle" to delete that vehicle and all its records (fuel and charging, maintenance, other). For a full wipe, uninstall the app from iOS — the SwiftData database and Keychain entries are removed automatically by iOS.</p>
         </details>
 
         <details>
             <summary>掃描出來的日期是 2015 年但實際是 2026 年？<span class="en-q">Why does the scanned date show 2015 when the actual year is 2026?</span></summary>
-            <p>這通常發生在台灣帳單使用民國紀年（例如「民國 115 年」）時。最新版本的 app 已經在 LLM prompt 裡加入民國→西元的轉換規則，新掃描的帳單應該會自動處理。若看到既有紀錄日期錯誤，可以在紀錄詳情頁直接點日期欄位修正。</p>
-            <p class="en">This typically happens with Taiwan receipts using Republic of China (ROC) calendar notation (e.g. "民國 115 年"). The latest version of the app includes ROC-to-Gregorian conversion rules in the LLM prompt, so new scans should handle this automatically. For existing records with wrong dates, tap the date field in the record detail view to correct it.</p>
+            <p>這通常發生在台灣帳單使用民國紀年（例如「民國 115 年」）時。最新版本的 app 已經在 LLM prompt 裡加入民國→西元的轉換規則，新掃描的帳單應該會自動處理。若看到既有紀錄日期錯誤，可以開啟該筆紀錄 → 點「編輯」修正日期。</p>
+            <p class="en">This typically happens with Taiwan receipts using Republic of China (ROC) calendar notation (e.g. "民國 115 年"). The latest version of the app includes ROC-to-Gregorian conversion rules in the LLM prompt, so new scans should handle this automatically. For existing records with wrong dates, open the record and tap "Edit" to correct the date.</p>
         </details>
     </div>
 
